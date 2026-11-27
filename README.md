@@ -75,4 +75,4 @@ Visualize os mapas gerados e, quando disponível, utilize um arquivo de referên
 
 **Sobre o projeto acadêmico**
 
-Este repositório apresenta uma parte da solução desenvolvida no Trabalho Interdisciplinar VI (TI6), do curso de Ciência da Computação da PUC Minas, com foco na interface da aplicação, no processamento das imagens e na visualização e validação dos resultados.
+Este repositório apresenta uma parte da solução desenvolvida em equipe no Trabalho Interdisciplinar VI (TI6), do curso de Ciência da Computação da PUC Minas, com foco na interface da aplicação, no processamento das imagens e na visualização e validação dos resultados.
